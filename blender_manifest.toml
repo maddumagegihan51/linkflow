@@ -1,0 +1,34 @@
+schema_version = "1.0.0"
+
+id = "linkflow"
+type = "add-on"
+name = "LinkFlow"
+author = "Gihan Nirmal Maddumage"
+maintainer = "Gihan Nirmal Maddumage <maddumagegihan51@gmail.com>"
+support = "https://github.com/maddumagegihan51/linkflow/issues"
+version = "2.0.0"
+tagline = "Production Link Library Management Toolkit for Blender"
+description = """
+LinkFlow is a comprehensive library management toolkit for Blender pipelines.
+Features include linked library management, dependency analysis, health diagnostics,
+override management, batch operations, smart search, path tools, and detailed reporting.
+Designed for studios and artists working with complex library pipelines.
+"""
+
+tags = [
+    "Pipeline",
+    "Object",
+]
+
+blender_version_min = "4.5.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
+
+copyright = [
+    "2026 Gihan Nirmal Maddumage",
+]
+
+[permissions]
+clipboard = "Copy library file paths to clipboard"
